@@ -14,6 +14,7 @@ tap "abue-ammar/tinycast" # tinycast
 tap "ivandokov/contrib"   # phockup
 tap "rjyo/moshi"          # moshi-hook (iPhone clipboard/notification sync)
 tap "theskumar/tap"       # personal casks (recordly, usagepal)
+tap "pierre-borckmans/tap" # clove
 
 # ---------------------------------------------------------------------------
 # GNU replacements for outdated macOS built-ins
@@ -148,6 +149,7 @@ brew "hl"            # log viewer
 brew "joshmedeski/sesh/sesh"  # smart tmux session manager
 brew "tmuxinator"    # tmux session manager
 brew "worktrunk"     # git worktree CLI for parallel work
+brew "pierre-borckmans/tap/clove"  # copy-on-write git worktrees from a warm golden image
 
 # ---------------------------------------------------------------------------
 # JS / Node
