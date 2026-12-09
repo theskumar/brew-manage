@@ -148,7 +148,6 @@ brew "hl"            # log viewer
 # ---------------------------------------------------------------------------
 brew "joshmedeski/sesh/sesh"  # smart tmux session manager
 brew "tmuxinator"    # tmux session manager
-brew "worktrunk"     # git worktree CLI for parallel work
 brew "pierre-borckmans/tap/clove"  # copy-on-write git worktrees from a warm golden image
 
 # ---------------------------------------------------------------------------
